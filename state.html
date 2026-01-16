@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="text">Dhikr count: 0</p>
+	
+	<script>
+	let counter = 0;
+		function clicked() 
+		{
+			counter++;
+			
+			document.getElementById("text").innerText = 
+			"Dhikr count: "+counter;
+		}
+	</script>
+	
+	<button onclick="clicked()">
+		Click
+    </button>
+	
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="text">Nothing has happened yet</p>
+	
+	<script>
+		function greet() 
+		{
+		  document.getElementById("text").innerText = 
+			"Hello " + document.getElementById("nameInput").value + " 👋";
+		}
+
+		function reset() 
+		{
+			document.getElementById("text").innerText =
+			  "Nothing has happened yet";
+			  
+			document.getElementById("nameInput").value = "";
+		}
+	</script>
+	
+	<input id="nameInput" placeholder="Type your name">
+	
+    <button onclick="greet()">
+		Greet
+    </button>
+
+	<button onclick="reset()">
+		Reset
+    </button>
+	
+		
+  </body>
+</html>

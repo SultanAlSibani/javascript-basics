@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="text">Dhikr count: 0</p>
+	
+	<script>
+	let counter = 0;
+	let limit = 33;
+	let completed = false;
+	
+	function getMessage()
+	{
+		if(counter == limit)
+		{
+			return "Dhikr count: "+counter+" — Completed ✔️";
+		}
+		else
+		{	
+				return "Dhikr count: "+counter;
+		}	
+	}
+	
+	function clicked() 
+	{
+		if(completed)
+		{
+			return;
+		}
+		
+		counter++;
+		
+		if(counter == limit)
+		{
+			completed = true;
+			document.getElementById("clickedButton").disabled = true;
+			
+		}
+		updateText();
+	}
+		
+	function reset()
+	{
+		counter = 0;
+		completed = false;
+		document.getElementById("clickedButton").disabled = false;
+		updateText();
+	}
+	
+	function updateText()
+	{
+		document.getElementById("text").innerText = getMessage();
+	}
+	</script>
+	
+	<button id="clickedButton"  onclick="clicked()">
+		Click
+    </button>
+	
+	<button onclick="reset()">
+		Reset
+    </button>
+	
+  </body>
+</html>

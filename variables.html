@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="text">Dhikr count: 0</p>
+	
+	<script>
+	let counter = 0;
+	let limit = 33;
+
+	function updateText()
+	{
+		if(counter == limit)
+		{
+			document.getElementById("text").innerText = 
+				"Dhikr count: "+counter+" — Completed ✔️";
+		}
+		else
+		{	
+			document.getElementById("text").innerText = 
+				"Dhikr count: "+counter;
+		}	
+	}
+	
+	function clicked() 
+	{
+		if(counter < limit)
+		{
+			counter++;
+		}
+		updateText();
+	}
+		
+	function reset()
+	{
+		counter = 0;
+		updateText();
+	}
+	
+	</script>
+	
+	<button onclick="clicked()">
+		Click
+    </button>
+	
+	<button onclick="reset()">
+		Reset
+    </button>
+	
+  </body>
+</html>

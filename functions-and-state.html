@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <p id="text">Nothing has happened yet</p>
+	
+	<script>
+		let count = 0;
+		let toggleCounter = 0;
+
+		function greet() 
+		{
+		  count = count + 1;
+
+		  if (toggleCounter == 0) 
+		  {
+			document.getElementById("text").innerText =
+			  "Hello Sultan 👋 (" + count + ")";
+			toggleCounter = 1;
+		  } 
+		  else 
+		  {
+			document.getElementById("text").innerText =
+			  "Welcome back! (" + count + ")";
+			toggleCounter = 0;
+		  }
+		}
+
+		function reset() 
+		{
+			count = 0;
+			toggleCounter = 0;
+			
+			document.getElementById("text").innerText =
+			  "Nothing has happened yet";
+		}
+		
+		
+	</script>
+	
+    <button onclick="greet()">
+		Greet
+    </button>
+
+	<button onclick="reset()">
+		Reset
+    </button>
+	
+		
+  </body>
+</html>
